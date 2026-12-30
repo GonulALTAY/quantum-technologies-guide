@@ -1,0 +1,10 @@
+{
+  "source": "local NumPy ideal calculations, seed-based synthetic shots; Ramsey illustrative model",
+  "seed": 20261230,
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "matplotlib": "3.10.8",
+  "hardware_runs": 0,
+  "feature_kernel_max_formula_difference": 2.220446049250313e-16,
+  "interference_max_formula_difference": 4.440892098500626e-16
+}

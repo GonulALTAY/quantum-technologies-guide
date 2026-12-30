@@ -1,0 +1,16 @@
+test_equal_z_probabilities (test_models.Examples.test_equal_z_probabilities) ... ok
+test_interference_formula (test_models.Examples.test_interference_formula) ... ok
+test_invalid_sensing (test_models.Examples.test_invalid_sensing) ... ok
+test_kernel_classical_equivalence (test_models.Examples.test_kernel_classical_equivalence) ... ok
+test_kernel_diagonal_symmetry_psd (test_models.Examples.test_kernel_diagonal_symmetry_psd) ... ok
+test_kernel_orthogonal (test_models.Examples.test_kernel_orthogonal) ... ok
+test_normalization (test_models.Examples.test_normalization) ... ok
+test_opposite_phases (test_models.Examples.test_opposite_phases) ... ok
+test_sensing_bounds (test_models.Examples.test_sensing_bounds) ... ok
+test_sensing_decay (test_models.Examples.test_sensing_decay) ... ok
+test_sensing_zero_time (test_models.Examples.test_sensing_zero_time) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.038s
+
+OK
